@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
+import Image from "next/image";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,14 +14,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "EduWatch — Learn by Grade",
+  title: "Teen Багш — Ангиараа суралц",
   description:
-    "A free, simple educational video platform organized by grade level. Watch curated YouTube lessons for grades 6 through 10.",
+    "6-аас 10-р ангийн сурагчдад зориулсан үнэ төлбөргүй, боловсролын видео платформ.",
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="mn">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
@@ -29,9 +33,16 @@ export default function RootLayout({ children }) {
           <nav className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
             <Link
               href="/"
-              className="text-xl font-bold tracking-tight text-white hover:text-primary-light transition-colors"
+              className="flex items-center gap-3 text-xl font-bold tracking-tight text-white hover:text-primary-light transition-colors"
             >
-              📚 EduWatch
+              <Image
+                src="/logo.png"
+                alt="Teen Багш Logo"
+                width={32}
+                height={32}
+                className="rounded-lg"
+              />
+              <span>Teen Багш</span>
             </Link>
           </nav>
         </header>
@@ -41,9 +52,17 @@ export default function RootLayout({ children }) {
 
         {/* ─── Footer ─── */}
         <footer className="border-t border-white/5 mt-16">
-          <div className="mx-auto max-w-5xl px-5 py-6 text-center text-sm text-muted">
-            © {new Date().getFullYear()} EduWatch · Built for learners
-            everywhere.
+          <div className="mx-auto max-w-5xl px-5 py-8 flex flex-col items-center gap-4 text-center">
+            <Image
+              src="/logo.png"
+              alt="Teen Багш Logo"
+              width={40}
+              height={40}
+              className="rounded-xl grayscale opacity-50"
+            />
+            <div className="text-sm text-muted">
+              © {new Date().getFullYear()} Teen Багш · Суралцагчдад зориулав.
+            </div>
           </div>
         </footer>
       </body>

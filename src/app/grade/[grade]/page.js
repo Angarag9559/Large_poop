@@ -13,8 +13,8 @@ export async function generateMetadata({ params }) {
   const g = Number(grade);
   if (!VALID_GRADES.includes(g)) return {};
   return {
-    title: `${g}th Grade Lessons — EduWatch`,
-    description: `Browse free lessons curated for ${g}th grade students.`,
+    title: `${g}-р ангийн хичээлүүд — Teen Багш`,
+    description: `${g}-р ангийн сурагчдад зориулсан үнэ төлбөргүй хичээлүүдийг үзээрэй.`,
   };
 }
 
@@ -31,17 +31,16 @@ export default async function GradePage({ params }) {
       {/* Breadcrumb */}
       <Link
         href="/"
-        className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 px-4 py-2 text-base font-medium text-white/80 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:text-white transition-all mb-8"
       >
-        ← Back to grades
+        ← Ангиуд руу буцах
       </Link>
 
       <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">
-        {g}th Grade Lessons
+        {g}-р ангийн хичээлүүд
       </h1>
       <p className="text-muted mb-8">
-        {gradeLessons.length} lesson{gradeLessons.length !== 1 && "s"} available
-        — tap a lesson to watch the video.
+        {gradeLessons.length} хичээл байна — хичээл дээр даран видеог үзнэ үү.
       </p>
 
       {/* Lesson cards — title only */}

@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
   const lesson = getLesson(Number(grade), slug);
   if (!lesson) return {};
   return {
-    title: `${lesson.title} — ${grade}th Grade — EduWatch`,
+    title: `${lesson.title} — ${grade}-р анги — Teen Багш`,
     description: lesson.description,
   };
 }
@@ -37,9 +37,9 @@ export default async function LessonPage({ params }) {
       {/* Breadcrumb */}
       <Link
         href={`/grade/${g}`}
-        className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 px-4 py-2 text-base font-medium text-white/80 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:text-white transition-all mb-8"
       >
-        ← Back to {g}th Grade lessons
+        ← {g}-р ангийн хичээлүүд рүү буцах
       </Link>
 
       {/* Title */}
@@ -61,7 +61,7 @@ export default async function LessonPage({ params }) {
       {/* Description */}
       <div className="rounded-2xl border border-white/5 bg-surface p-5 sm:p-6">
         <h2 className="text-sm font-medium text-muted uppercase tracking-wide mb-2">
-          About this lesson
+          Энэхүү хичээлийн тухай
         </h2>
         <p className="text-base text-foreground/90 leading-relaxed">
           {lesson.description}

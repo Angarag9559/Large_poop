@@ -2,115 +2,115 @@ const lessons = {
   6: [
     {
       slug: "intro-to-fractions",
-      title: "Introduction to Fractions",
+      title: "Бутархайн тухай ойлголт",
       description:
-        "Learn the basics of fractions — what they are, how to read them, and why they matter in everyday life.",
+        "Бутархайн үндсэн ойлголтуудыг сурцгаая - бутархай гэж юу болох, хэрхэн унших, яагаад амьдралд хэрэгтэй талаар.",
       videoUrl: "https://www.youtube.com/watch?v=n0FZhQ_GkKw",
     },
     {
       slug: "basic-geometry",
-      title: "Basic Geometry: Shapes & Angles",
+      title: "Геометрийн үндэс: Дүрс ба өнцөг",
       description:
-        "Explore different geometric shapes, learn about angles, and discover how geometry is all around us.",
+        "Янз бүрийн геометрийн дүрсүүдийг судалж, өнцгийн талаар суралцан, геометр бидний эргэн тойронд хэрхэн байдгийг олж мэдээрэй.",
       videoUrl: "https://www.youtube.com/watch?v=mLeNaZcy-hE",
     },
     {
       slug: "understanding-ratios",
-      title: "Understanding Ratios",
+      title: "Харьцааг ойлгох нь",
       description:
-        "A fun and easy introduction to ratios — learn how to compare quantities and solve ratio problems step by step.",
+        "Харьцааны тухай хөгжилтэй бөгөөд хялбар танилцуулга — тоо хэмжээг хэрхэн харьцуулах, харьцааны бодлогуудыг алхам алхмаар хэрхэн бодох талаар суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=RQ2nYUBVvqI",
     },
   ],
   7: [
     {
       slug: "intro-to-algebra",
-      title: "Intro to Algebra",
+      title: "Алгебрын үндэс",
       description:
-        "Start your algebra journey! Understand variables, expressions, and simple equations in a clear and fun way.",
+        "Алгебрын аяллаа эхлүүлээрэй! Хувьсагч, илэрхийлэл, энгийн тэгшитгэлийг ойлгомжтой бөгөөд хөгжилтэй байдлаар ойлгоорой.",
       videoUrl: "https://www.youtube.com/watch?v=NybHckSEQBI",
     },
     {
       slug: "proportions-and-percentages",
-      title: "Proportions and Percentages",
+      title: "Пропорц ба хувь",
       description:
-        "Master proportions and percentages — essential skills for math class and real-world problem solving.",
+        "Пропорц болон хувийг эзэмшээрэй — математикийн хичээл болон бодит амьдрал дээрх асуудлыг шийдвэрлэхэд зайлшгүй шаардлагатай ур чадварууд.",
       videoUrl: "https://www.youtube.com/watch?v=rR95Cbcjzus",
     },
     {
       slug: "water-cycle",
-      title: "The Water Cycle Explained",
+      title: "Усны эргэлтийг тайлбарлах нь",
       description:
-        "Follow a drop of water through evaporation, condensation, and precipitation in this animated science lesson.",
+        "Энэхүү шинжлэх ухааны хэлбэртэй хичээлээр ууршилт, конденсаци, хур тунадас гэх мэт усны дуслын аяллыг дагаарай.",
       videoUrl: "https://www.youtube.com/watch?v=al-do-HGuIk",
     },
   ],
   8: [
     {
       slug: "linear-equations",
-      title: "Linear Equations & Graphs",
+      title: "Шугаман тэгшитгэл ба график",
       description:
-        "Learn how to solve and graph linear equations. Understand slope, y-intercept, and what makes a line straight.",
+        "Шугаман тэгшитгэлийг хэрхэн бодож, график зурах талаар суралц. Налуу буюу өнцгийн коэффициент, y-тэнхлэгтэй огтлолцох цэг болон юу графикийг шулуун болгодог талаар ойлгоорой.",
       videoUrl: "https://www.youtube.com/watch?v=MXV65i9g1Xg",
     },
     {
       slug: "pythagorean-theorem",
-      title: "Introduction to the Pythagorean Theorem",
+      title: "Пифагорын теоремын үндэс",
       description:
-        "Discover one of the most famous theorems in math! Learn how to find the missing side of a right triangle.",
+        "Математикийн хамгийн алдартай теоремуудын нэгийг олж мэдээрэй! Тэгш өнцөгт гурвалжны мэдэгдэхгүй байгаа талыг хэрхэн олох талаар суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=uthjpYKD7Ng",
     },
     {
       slug: "atoms-periodic-table",
-      title: "Atoms and the Periodic Table",
+      title: "Атом ба үелэх систем",
       description:
-        "Dive into chemistry basics — learn about atomic structure, elements, and how the periodic table is organized.",
+        "Химийн шинжлэх ухааны үндэс рүү шумбаарай — атомын бүтэц, химийн элементүүд болон үелэх систем хэрхэн зохион байгуулагдсан талаар суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=5lVMraZGenM",
     },
   ],
   9: [
     {
       slug: "quadratic-equations",
-      title: "Quadratic Equations Made Easy",
+      title: "Квадрат тэгшитгэлийг хялбарчлах нь",
       description:
-        "Solve quadratic equations with confidence — learn factoring, the quadratic formula, and graphing parabolas.",
+        "Квадрат тэгшитгэлийг өөртөө итгэлтэйгээр бодоорой — үржигдэхүүнд задлах, квадрат тэгшитгэлийн томьёо болон парабол зурах талаар суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=IlNAJl36-10",
     },
     {
       slug: "intro-to-biology-cells",
-      title: "Introduction to Biology: Cells",
+      title: "Биологийн үндэс: Эс",
       description:
-        "Explore the building blocks of life. Learn about cell structure, organelles, and the difference between plant and animal cells.",
+        "Амьдралын үндсэн нэгжийг судал. Эсийн бүтэц, органелл болон ургамал, амьтны эсийн ялгааны талаар суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=URUJD5NEXC8",
     },
     {
       slug: "newtons-laws",
-      title: "Newton's Laws of Motion",
+      title: "Ньютоны хөдөлгөөний хуулиуд",
       description:
-        "Understand the three laws that govern motion — from inertia to action-reaction, explained with real-world examples.",
+        "Хөдөлгөөнийг зохицуулдаг гурван хуулийг ойлгох — инерцээс эхлээд үйлдэл-эсрэг үйлдэл хүртэл, бодит амьдрал дээрх жишээнүүдээр тайлбарласан болно.",
       videoUrl: "https://www.youtube.com/watch?v=kKKM8Y-u7ds",
     },
   ],
   10: [
     {
       slug: "trigonometry",
-      title: "Trigonometry: Sin, Cos, Tan",
+      title: "Тригонометр: Синус, Косинус, Тангенс",
       description:
-        "An easy introduction to trigonometric ratios — learn how sine, cosine, and tangent help us measure triangles.",
+        "Тригонометрийн харьцааны хялбар танилцуулга — синус, косинус, тангенс нь гурвалжныг хэмжихэд хэрхэн тусалдаг болохыг суралцаарай.",
       videoUrl: "https://www.youtube.com/watch?v=PUB0TaZ7bhA",
     },
     {
       slug: "chemical-reactions",
-      title: "Chemical Reactions & Equations",
+      title: "Химийн урвал ба тэгшитгэл",
       description:
-        "Understand how chemical reactions work, how to balance equations, and the different types of reactions.",
+        "Химийн урвал хэрхэн явагддаг, тэгшитгэлийг хэрхэн тэнцвэржүүлэх, мөн урвалын янз бүрийн төрлүүдийн талаар ойлгоорой.",
       videoUrl: "https://www.youtube.com/watch?v=eNsVaUCzvLA",
     },
     {
       slug: "basics-of-statistics",
-      title: "The Basics of Statistics",
+      title: "Статистикийн үндэс",
       description:
-        "Learn mean, median, mode, and range. Build a strong foundation in data analysis and interpretation.",
+        "Дундаж, медиан, моод болон далайцыг сурцгаая. Өгөгдөлд дүн шинжилгээ хийх, тайлбарлах бат бөх суурийг бий болго.",
       videoUrl: "https://www.youtube.com/watch?v=xxpc-HPKN28",
     },
   ],
